@@ -43,4 +43,4 @@ An interactive three-page Power BI dashboard analyzing employee attrition volume
 
 * **Tools:** Power BI Desktop, DAX
 - **DAX & Data Modeling:** Created explicit DAX measures for **Attrition Rate (%)** and **Estimated Turnover Cost**, used standard aggregations (`SUM`, `AVERAGE`, `COUNT`), and built custom `SWITCH` sorting columns to order **Age Bands** and **Tenure Brackets** chronologically.
-- **Interactive Design:** Structured three pages with cross-filtering slicers (**Department**, **Job Role**, **Experience Level**) and visual-level filters to isolate active vs. exited employee metrics.**
+- **Interactive Design:** Structured three pages with cross-filtering slicers (**Department**, **Job Role**, **Experience Level**) and visual-level filters to isolate active vs. exited employee metrics.
