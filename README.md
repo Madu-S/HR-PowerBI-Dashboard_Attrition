@@ -7,7 +7,7 @@ An interactive three-page Power BI dashboard analyzing employee attrition volume
 ## Dashboard Previews
 
 ### 1. Attrition Snapshot - Count Perspective
-![Attrition Count Perspective](<Attrition Count.png>)
+![Attrition Count Perspective](<Attrition Count.png?raw=true>)
 
 ### 2. Attrition Snapshot - Rate & Driver Perspective
 ![Attrition Rate Perspective](<Attrition Rate.png>)
